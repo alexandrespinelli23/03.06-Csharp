@@ -1,0 +1,16 @@
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\bin\Debug\net9.0-windows\03.06.exe
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\bin\Debug\net9.0-windows\03.06.deps.json
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\bin\Debug\net9.0-windows\03.06.runtimeconfig.json
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\bin\Debug\net9.0-windows\03.06.dll
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\bin\Debug\net9.0-windows\03.06.pdb
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\obj\Debug\net9.0-windows\_03._06.Form1.resources
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\obj\Debug\net9.0-windows\03.06.csproj.GenerateResource.cache
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\obj\Debug\net9.0-windows\03.06.GeneratedMSBuildEditorConfig.editorconfig
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\obj\Debug\net9.0-windows\03.06.AssemblyInfoInputs.cache
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\obj\Debug\net9.0-windows\03.06.AssemblyInfo.cs
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\obj\Debug\net9.0-windows\03.06.csproj.CoreCompileInputs.cache
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\obj\Debug\net9.0-windows\03.06.dll
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\obj\Debug\net9.0-windows\refint\03.06.dll
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\obj\Debug\net9.0-windows\03.06.pdb
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\obj\Debug\net9.0-windows\03.06.genruntimeconfig.cache
+D:\Alexandre Fatec\2025\DS\03.06\03.06\03.06\obj\Debug\net9.0-windows\ref\03.06.dll
